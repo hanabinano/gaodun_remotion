@@ -1,0 +1,113 @@
+{
+  "theme": {
+    "name": "red-gold-impact-particles",
+    "palette": {
+      "primary": "#A50000",
+      "secondary": "#FF2A10",
+      "accent": "#FFE200",
+      "background": "#350000",
+      "text": "#FFFFFF",
+      "muted": "#FFD6C2"
+    },
+    "fontFamily": "Source Han Sans SC, Alibaba PuHuiTi, PingFang SC, Microsoft YaHei, sans-serif",
+    "footerText": "欢迎转发给有需要的人",
+    "backgroundPreset": "redGoldImpact",
+    "backgroundMusic": "audio/template-bgm.mp3",
+    "backgroundMusicVolume": 0.72
+  },
+  "durationSeconds": 6,
+  "pages": [
+    {
+      "id": "scholarship-list",
+      "type": "rankList",
+      "title": "华南理工大学\n研究生奖学金有哪些",
+      "highlights": [
+        {
+          "label": "资助项目",
+          "value": "资助金额",
+          "tone": "accent"
+        }
+      ],
+      "items": [
+        {
+          "label": "国家助学金",
+          "value": "6000元/年",
+          "emphasis": "strong"
+        },
+        {
+          "label": "学业奖学金",
+          "value": "6000元/年",
+          "emphasis": "strong"
+        },
+        {
+          "label": "助研津贴",
+          "value": "据学科标准",
+          "emphasis": "strong"
+        },
+        {
+          "label": "助管助教",
+          "value": "800元/月",
+          "emphasis": "strong"
+        },
+        {
+          "label": "国家助学贷款",
+          "value": "最高20000/年",
+          "emphasis": "strong"
+        },
+        {
+          "label": "国家奖学金",
+          "value": "20000元/人",
+          "emphasis": "strong"
+        },
+        {
+          "label": "校长奖学金",
+          "value": "20000元/人",
+          "emphasis": "strong"
+        }
+      ],
+      "durationSeconds": 3,
+      "animation": {
+        "preset": "fadeUpCard",
+        "transition": "push",
+        "textEffect": "bouncePop",
+        "itemTextEffect": "fadeUp"
+      }
+    },
+    {
+      "id": "comment-cta",
+      "type": "cta",
+      "title": "评论区留下你的 “学院”",
+      "highlights": [
+        {
+          "label": "领取",
+          "value": "政策白皮书",
+          "tone": "accent"
+        }
+      ],
+      "items": [
+        {
+          "label": "领取 华南理工",
+          "value": "保研政策",
+          "emphasis": "strong"
+        },
+        {
+          "label": "领取 华南理工",
+          "value": "保研白皮书",
+          "emphasis": "strong"
+        },
+        {
+          "label": "领取 华南理工",
+          "value": "保研规划",
+          "emphasis": "strong"
+        }
+      ],
+      "durationSeconds": 3,
+      "animation": {
+        "preset": "pushZoom",
+        "transition": "slide",
+        "textEffect": "impactShake",
+        "itemTextEffect": "slideLeft"
+      }
+    }
+  ]
+}

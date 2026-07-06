@@ -1,0 +1,1660 @@
+/* Locked red-gold reference template. Loaded after the base styles on purpose. */
+.scene-content {
+  padding: 108px 36px 176px;
+}
+
+.rank-layout {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.rank-title-block {
+  width: 100%;
+  max-width: none;
+  margin-bottom: 60px;
+}
+
+.rank-layout .video-title {
+  display: block;
+  box-sizing: border-box;
+  width: calc(100% - 28px);
+  max-width: none;
+  margin: 0 auto;
+  padding: 54px 48px 58px;
+  border-radius: 68px;
+  background: #ffe200;
+  color: #050505;
+  font-size: 76px;
+  font-weight: 900;
+  line-height: 1.16;
+  text-align: center;
+  white-space: pre;
+  text-wrap: initial;
+  -webkit-text-stroke: 0 transparent;
+  text-shadow: none;
+  box-shadow:
+    0 22px 46px rgba(0, 0, 0, 0.3),
+    inset 0 -8px 0 rgba(255, 184, 0, 0.28);
+}
+
+.animated-title {
+  position: relative;
+  overflow: hidden;
+  transform-origin: center;
+  will-change: transform;
+}
+
+.title-text {
+  position: relative;
+  z-index: 2;
+  display: block;
+  white-space: pre;
+}
+
+.title-shine {
+  position: absolute;
+  z-index: 1;
+  top: -42%;
+  bottom: -42%;
+  left: 0;
+  width: 160px;
+  pointer-events: none;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(255, 255, 255, 0.18) 30%,
+    rgba(255, 255, 255, 0.72) 50%,
+    rgba(255, 255, 255, 0.18) 70%,
+    transparent 100%
+  );
+  mix-blend-mode: screen;
+  filter: blur(1px);
+}
+
+.rank-header-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  margin: 0 12px 36px;
+}
+
+.rank-header-row span,
+.rank-header-row strong {
+  color: #ffffff;
+  font-size: 62px;
+  font-weight: 900;
+  line-height: 1;
+  text-shadow:
+    3px 4px 0 rgba(0, 0, 0, 0.78),
+    0 0 12px rgba(255, 255, 255, 0.16);
+}
+
+.rank-header-row strong {
+  justify-self: end;
+  color: #ffe200;
+  -webkit-text-stroke: 0 transparent;
+  text-shadow:
+    0 4px 0 rgba(92, 20, 0, 0.72),
+    0 0 18px rgba(255, 224, 0, 0.58);
+}
+
+.rank-list {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.rank-row {
+  min-height: 108px;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 500px;
+  align-items: center;
+  gap: 20px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+.rank-name {
+  color: #ffffff;
+  font-size: 60px;
+  font-weight: 900;
+  line-height: 1.1;
+  -webkit-text-stroke: 0 transparent;
+  text-shadow:
+    3px 4px 0 rgba(0, 0, 0, 0.82),
+    -1px -1px 0 rgba(0, 0, 0, 0.5);
+}
+
+.rank-value {
+  justify-self: end;
+  color: #ffe200;
+  font-size: 60px;
+  font-weight: 900;
+  line-height: 1;
+  white-space: nowrap;
+  -webkit-text-stroke: 0 transparent;
+  text-shadow:
+    0 4px 0 rgba(92, 20, 0, 0.72),
+    0 0 18px rgba(255, 224, 0, 0.58);
+}
+
+.comment-cta-layout {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 98px;
+  padding-bottom: 160px;
+}
+
+.comment-cta-lead {
+  display: flex;
+  align-items: baseline;
+  justify-content: center;
+  gap: 30px;
+  white-space: nowrap;
+  transform-origin: center;
+  will-change: transform;
+}
+
+.comment-cta-lead span {
+  color: #ffffff;
+  font-size: 70px;
+  font-weight: 900;
+  line-height: 1.08;
+  text-shadow:
+    3px 4px 0 rgba(0, 0, 0, 0.82),
+    -1px -1px 0 rgba(0, 0, 0, 0.56);
+}
+
+.comment-cta-lead strong {
+  color: #ff2f5d;
+  font-size: 74px;
+  font-weight: 900;
+  line-height: 1.08;
+  -webkit-text-stroke: 2px #ffffff;
+  text-shadow:
+    3px 4px 0 rgba(0, 0, 0, 0.78),
+    0 0 20px rgba(255, 47, 93, 0.48);
+}
+
+.comment-cta-lines {
+  display: flex;
+  flex-direction: column;
+  gap: 84px;
+}
+
+.comment-cta-line {
+  display: flex;
+  align-items: baseline;
+  gap: 28px;
+  white-space: nowrap;
+}
+
+.comment-cta-line span {
+  color: #ffffff;
+  font-size: 68px;
+  font-weight: 900;
+  text-shadow:
+    3px 4px 0 rgba(0, 0, 0, 0.82),
+    -1px -1px 0 rgba(0, 0, 0, 0.56);
+}
+
+.comment-cta-line strong {
+  color: #ffe200;
+  font-size: 72px;
+  font-weight: 900;
+  line-height: 1.08;
+  -webkit-text-stroke: 0 transparent;
+  text-shadow:
+    0 4px 0 rgba(92, 20, 0, 0.72),
+    0 0 18px rgba(255, 224, 0, 0.58);
+}
+
+.video-footer {
+  left: 36px;
+  right: 36px;
+  bottom: 64px;
+  min-height: 0;
+  padding: 0;
+  border-radius: 0;
+  background: transparent;
+  color: #ffe200;
+  font-size: 60px;
+  font-weight: 900;
+  line-height: 1.12;
+  box-shadow: none;
+  -webkit-text-stroke: 0 transparent;
+  text-shadow:
+    0 4px 0 rgba(92, 20, 0, 0.72),
+    0 0 18px rgba(255, 224, 0, 0.58);
+}
+
+.scene-cta .video-footer {
+  display: none;
+}
+
+/* Selectable dynamic backgrounds. */
+.campus-bg.bg-redGoldImpact {
+  background:
+    radial-gradient(circle at 50% 76%, rgba(255, 246, 149, 0.95) 0 2.4%, rgba(255, 89, 19, 0.72) 6%, rgba(205, 17, 7, 0.44) 22%, transparent 42%),
+    radial-gradient(circle at 50% 66%, rgba(255, 40, 17, 0.92), transparent 34%),
+    linear-gradient(180deg, #560000 0%, #250000 40%, #c31205 72%, #ff2a10 100%);
+}
+
+.campus-bg.bg-blueCampusGlass {
+  background:
+    radial-gradient(circle at 50% 72%, rgba(255, 226, 0, 0.76), transparent 18%),
+    radial-gradient(circle at 20% 20%, rgba(117, 205, 255, 0.62), transparent 32%),
+    linear-gradient(180deg, #073b82 0%, #0f67c9 48%, #e8f7ff 100%);
+}
+
+.campus-bg.bg-blueCampusGlass .campus-sky {
+  background:
+    linear-gradient(115deg, rgba(255, 255, 255, 0.18) 0 20%, transparent 20% 100%),
+    repeating-linear-gradient(90deg, rgba(255, 255, 255, 0.11) 0 2px, transparent 2px 76px);
+  opacity: 0.9;
+}
+
+.campus-bg.bg-blueCampusGlass .campus-building {
+  display: grid;
+  background: rgba(255, 255, 255, 0.2);
+  border: 4px solid rgba(255, 255, 255, 0.22);
+  filter: blur(8px);
+  opacity: 0.74;
+}
+
+.campus-bg.bg-blueCampusGlass .campus-building span {
+  display: block;
+  background: rgba(255, 255, 255, 0.58);
+}
+
+.campus-bg.bg-blueCampusGlass .impact-beam {
+  background: linear-gradient(180deg, transparent, rgba(121, 213, 255, 0.58), transparent);
+}
+
+.campus-bg.bg-blueCampusGlass .impact-flare {
+  background:
+    radial-gradient(circle, rgba(255, 250, 176, 0.95) 0 4%, rgba(255, 218, 76, 0.72) 6% 12%, rgba(56, 175, 255, 0.32) 22%, transparent 56%),
+    conic-gradient(from 0deg, transparent, rgba(255, 255, 255, 0.75), transparent, rgba(84, 194, 255, 0.6), transparent);
+}
+
+.campus-bg.bg-blueCampusGlass .particle {
+  background: rgba(255, 232, 84, 0.9);
+  box-shadow: 0 0 20px rgba(255, 232, 84, 0.72);
+}
+
+.campus-bg.bg-blueCampusGlass .campus-ribbon {
+  background: linear-gradient(90deg, transparent, rgba(30, 136, 229, 0.72), rgba(255, 226, 0, 0.42), rgba(30, 136, 229, 0.72), transparent);
+}
+
+.campus-bg.bg-goldSpotlight {
+  background:
+    radial-gradient(circle at 50% 70%, rgba(255, 244, 157, 0.95) 0 4%, rgba(255, 192, 46, 0.68) 11%, rgba(150, 81, 10, 0.28) 30%, transparent 54%),
+    radial-gradient(circle at 50% 0%, rgba(255, 197, 79, 0.5), transparent 38%),
+    linear-gradient(180deg, #220807 0%, #4b1908 42%, #ba4d08 100%);
+}
+
+.campus-bg.bg-goldSpotlight .campus-sky {
+  background:
+    conic-gradient(from 210deg at 50% 14%, transparent 0 24%, rgba(255, 224, 119, 0.26) 26% 33%, transparent 36% 100%),
+    repeating-linear-gradient(90deg, rgba(255, 174, 55, 0.12) 0 4px, transparent 4px 86px);
+}
+
+.campus-bg.bg-goldSpotlight .impact-beam {
+  background: linear-gradient(180deg, transparent, rgba(255, 208, 87, 0.64), transparent);
+  filter: blur(15px);
+}
+
+.campus-bg.bg-goldSpotlight .particle,
+.campus-bg.bg-goldSpotlight .particle-glow {
+  background: #fff1a8;
+  box-shadow:
+    0 0 18px rgba(255, 241, 168, 0.95),
+    0 0 44px rgba(255, 172, 40, 0.72);
+}
+
+.campus-bg.bg-goldSpotlight .campus-ribbon {
+  background: linear-gradient(90deg, transparent, rgba(255, 210, 77, 0.82), rgba(255, 255, 255, 0.34), rgba(255, 148, 37, 0.74), transparent);
+}
+
+.campus-bg.bg-techGrid {
+  background:
+    radial-gradient(circle at 50% 68%, rgba(0, 225, 255, 0.58), transparent 22%),
+    linear-gradient(180deg, #061427 0%, #071a38 55%, #102b54 100%);
+}
+
+.campus-bg.bg-techGrid .campus-sky {
+  background:
+    linear-gradient(rgba(74, 204, 255, 0.16) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(74, 204, 255, 0.16) 1px, transparent 1px),
+    radial-gradient(circle at 50% 12%, rgba(78, 234, 255, 0.28), transparent 30%);
+  background-size: 86px 86px, 86px 86px, auto;
+  filter: blur(0);
+  opacity: 0.74;
+}
+
+.campus-bg.bg-techGrid .impact-beam {
+  background: linear-gradient(180deg, transparent, rgba(0, 229, 255, 0.56), transparent);
+}
+
+.campus-bg.bg-techGrid .impact-flare {
+  background:
+    radial-gradient(circle, rgba(185, 252, 255, 0.95) 0 3%, rgba(0, 229, 255, 0.72) 6% 12%, rgba(0, 118, 255, 0.28) 24%, transparent 58%),
+    conic-gradient(from 0deg, transparent, rgba(0, 229, 255, 0.8), transparent, rgba(255, 226, 0, 0.48), transparent);
+}
+
+.campus-bg.bg-techGrid .particle,
+.campus-bg.bg-techGrid .particle-glow {
+  background: #74f7ff;
+  box-shadow:
+    0 0 18px rgba(116, 247, 255, 0.9),
+    0 0 42px rgba(0, 130, 255, 0.72);
+}
+
+.campus-bg.bg-techGrid .campus-ribbon {
+  background: linear-gradient(90deg, transparent, rgba(0, 225, 255, 0.58), rgba(255, 226, 0, 0.28), rgba(0, 225, 255, 0.58), transparent);
+}
+
+/* Reference template 1: red two-column rate ranking. */
+.campus-bg.bg-redRateRanking {
+  background:
+    radial-gradient(circle at 82% 7%, rgba(255, 255, 255, 0.72) 0 1.8%, transparent 2.4%),
+    radial-gradient(circle at 14% 18%, rgba(255, 255, 255, 0.42) 0 1.4%, transparent 2%),
+    radial-gradient(circle at 50% 58%, rgba(255, 77, 38, 0.86), transparent 42%),
+    radial-gradient(circle at 50% 96%, rgba(255, 242, 171, 0.72), transparent 22%),
+    linear-gradient(180deg, #f04a35 0%, #dd151b 40%, #cf0812 100%);
+}
+
+.campus-bg.bg-redRateRanking .campus-sky {
+  background:
+    radial-gradient(circle at 12% 8%, rgba(255, 255, 255, 0.42) 0 1.6%, transparent 2.4%),
+    radial-gradient(circle at 74% 13%, rgba(255, 255, 255, 0.5) 0 1.3%, transparent 2.1%),
+    radial-gradient(circle at 92% 28%, rgba(255, 255, 255, 0.34) 0 2%, transparent 3%),
+    repeating-radial-gradient(circle at 80% 24%, rgba(255, 255, 255, 0.22) 0 3px, transparent 4px 34px),
+    linear-gradient(180deg, rgba(255, 255, 255, 0.14), transparent 45%);
+  filter: blur(2px);
+  opacity: 0.9;
+}
+
+.campus-bg.bg-redRateRanking .campus-building {
+  display: none;
+}
+
+.campus-bg.bg-redRateRanking .impact-flare {
+  top: 93%;
+  opacity: 0.38;
+}
+
+.campus-bg.bg-redRateRanking .impact-beam {
+  opacity: 0.18;
+}
+
+.campus-bg.bg-redRateRanking .particle {
+  background: rgba(255, 255, 255, 0.78);
+  box-shadow: 0 0 18px rgba(255, 255, 255, 0.58);
+}
+
+.campus-bg.bg-redRateRanking .campus-ribbon {
+  display: none;
+}
+
+.template-redRateRanking .scene-content {
+  padding: 58px 52px 86px;
+}
+
+.template-redRateRanking .rank-title-block {
+  margin-bottom: 36px;
+}
+
+.template-redRateRanking .rank-layout .video-title {
+  width: 100%;
+  padding: 0;
+  border-radius: 0;
+  background: transparent;
+  color: #fff7bf;
+  font-size: 82px;
+  line-height: 1.06;
+  -webkit-text-stroke: 2px #7b160b;
+  text-shadow:
+    3px 4px 0 rgba(103, 8, 5, 0.86),
+    -1px -1px 0 rgba(255, 255, 255, 0.7),
+    0 0 18px rgba(255, 255, 255, 0.36);
+  box-shadow: none;
+}
+
+.template-redRateRanking .rank-header-row {
+  grid-template-columns: minmax(0, 1fr) 305px;
+  margin: 0 22px 34px;
+}
+
+.template-redRateRanking .rank-header-row span,
+.template-redRateRanking .rank-header-row strong {
+  color: #ffe500;
+  font-size: 48px;
+  text-align: center;
+  -webkit-text-stroke: 1px #000000;
+  text-shadow:
+    2px 3px 0 #000000,
+    0 0 12px rgba(255, 229, 0, 0.44);
+}
+
+.template-redRateRanking .rank-header-row strong {
+  color: #ffffff;
+  justify-self: center;
+  -webkit-text-stroke: 1px rgba(255, 45, 92, 0.7);
+  text-shadow:
+    0 0 10px rgba(255, 47, 93, 0.82),
+    2px 3px 0 rgba(122, 12, 12, 0.72);
+}
+
+.template-redRateRanking .rank-list {
+  gap: 23px;
+}
+
+.template-redRateRanking .rank-row {
+  min-height: 86px;
+  grid-template-columns: minmax(0, 1fr) 305px;
+  gap: 22px;
+}
+
+.template-redRateRanking .rank-name {
+  color: #ffe500;
+  font-size: 50px;
+  line-height: 1.08;
+  text-align: center;
+  -webkit-text-stroke: 2px #000000;
+  text-shadow:
+    3px 3px 0 #000000,
+    0 0 14px rgba(255, 229, 0, 0.35);
+}
+
+.template-redRateRanking .rank-value {
+  justify-self: center;
+  color: #ffffff;
+  font-size: 52px;
+  -webkit-text-stroke: 1px rgba(255, 47, 93, 0.84);
+  text-shadow:
+    0 0 12px rgba(255, 47, 93, 0.88),
+    2px 3px 0 rgba(116, 9, 16, 0.82);
+}
+
+.template-redRateRanking .video-footer {
+  display: none;
+}
+
+/* Absolute last lock: template 3 uses the uploaded campus image directly. */
+.campus-bg.bg-campusGateBlur {
+  inset: 0 !important;
+  overflow: hidden !important;
+  background: none !important;
+}
+
+.campus-bg.bg-campusGateBlur .campus-bg-image {
+  position: absolute !important;
+  inset: 0 !important;
+  z-index: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: fill !important;
+  opacity: 1 !important;
+  filter: none !important;
+  transform: none !important;
+}
+
+.campus-bg.bg-campusGateBlur::before,
+.campus-bg.bg-campusGateBlur::after,
+.campus-bg.bg-campusGateBlur .campus-sky,
+.campus-bg.bg-campusGateBlur .campus-building,
+.campus-bg.bg-campusGateBlur .impact-beam,
+.campus-bg.bg-campusGateBlur .impact-flare,
+.campus-bg.bg-campusGateBlur .impact-particles,
+.campus-bg.bg-campusGateBlur .campus-ribbon {
+  display: none !important;
+  opacity: 0 !important;
+}
+
+.template-campusRateRanking .scene-vignette {
+  display: none !important;
+}
+
+.has-custom-color {
+  color: var(--field-color) !important;
+  -webkit-text-fill-color: var(--field-color) !important;
+}
+
+.has-custom-font-size {
+  font-size: var(--field-font-size) !important;
+}
+
+.video-root .scene .has-custom-color,
+.video-root .scene .has-custom-color .title-text {
+  color: var(--field-color) !important;
+  -webkit-text-fill-color: var(--field-color) !important;
+}
+
+.video-root .scene .has-custom-font-size,
+.video-root .scene .has-custom-font-size .title-text {
+  font-size: var(--field-font-size) !important;
+}
+
+/* Render performance lock: avoid full-screen dynamic blur on low-CPU servers. */
+.campus-bg:not(.bg-campusGateBlur) .campus-sky,
+.campus-bg:not(.bg-campusGateBlur) .impact-beam,
+.campus-bg:not(.bg-campusGateBlur) .impact-flare,
+.campus-bg:not(.bg-campusGateBlur) .campus-ribbon,
+.campus-bg:not(.bg-campusGateBlur) .campus-building {
+  filter: none !important;
+}
+
+.campus-bg:not(.bg-campusGateBlur) .impact-beam {
+  width: 42px !important;
+  opacity: 0.46 !important;
+  background: linear-gradient(
+    180deg,
+    transparent,
+    rgba(255, 78, 35, 0.42),
+    transparent
+  ) !important;
+}
+
+.campus-bg:not(.bg-campusGateBlur) .impact-flare {
+  width: 440px !important;
+  height: 440px !important;
+  margin-left: -220px !important;
+  margin-top: -220px !important;
+  mix-blend-mode: normal !important;
+  background: radial-gradient(
+    circle,
+    rgba(255, 255, 190, 0.94) 0 4%,
+    rgba(255, 198, 45, 0.7) 8% 14%,
+    rgba(255, 58, 18, 0.34) 24%,
+    transparent 58%
+  ) !important;
+}
+
+.campus-bg:not(.bg-campusGateBlur) .campus-ribbon {
+  height: 110px !important;
+  opacity: 0.52 !important;
+}
+
+.campus-bg:not(.bg-campusGateBlur) .particle,
+.campus-bg:not(.bg-campusGateBlur) .particle-glow {
+  box-shadow: none !important;
+}
+
+.campus-bg:not(.bg-campusGateBlur) .particle-glow {
+  outline: 3px solid rgba(255, 244, 166, 0.26);
+}
+
+.has-custom-color {
+  color: var(--field-color) !important;
+  -webkit-text-fill-color: var(--field-color) !important;
+}
+
+.has-custom-font-size {
+  font-size: var(--field-font-size) !important;
+}
+
+/* Final background lock for the campus gate ranking template. */
+.campus-bg.bg-campusGateBlur {
+  background-color: #dfeaf3 !important;
+  background-position: center !important;
+  background-repeat: no-repeat !important;
+  background-size: cover !important;
+  inset: 0 !important;
+}
+
+.campus-bg.bg-campusGateBlur::before,
+.campus-bg.bg-campusGateBlur::after,
+.campus-bg.bg-campusGateBlur .campus-sky,
+.campus-bg.bg-campusGateBlur .campus-building,
+.campus-bg.bg-campusGateBlur .impact-beam,
+.campus-bg.bg-campusGateBlur .impact-flare,
+.campus-bg.bg-campusGateBlur .impact-particles,
+.campus-bg.bg-campusGateBlur .campus-ribbon {
+  display: none !important;
+}
+
+.template-campusRateRanking .scene-vignette {
+  display: none !important;
+}
+
+.template-campusRateRanking .rank-layout .video-title,
+.template-campusRateRanking .rank-header-row-three span,
+.template-campusRateRanking .rank-header-row-three strong,
+.template-campusRateRanking .rank-name,
+.template-campusRateRanking .rank-meta,
+.template-campusRateRanking .rank-value {
+  -webkit-text-stroke: 0 transparent !important;
+}
+
+.template-campusRateRanking .rank-layout .video-title {
+  color: #fff8ed !important;
+  text-shadow:
+    0 6px 0 rgba(255, 96, 68, 0.72),
+    0 14px 18px rgba(150, 47, 28, 0.22) !important;
+}
+
+.template-campusRateRanking .rank-header-row-three span,
+.template-campusRateRanking .rank-header-row-three strong {
+  color: #ffe500 !important;
+  text-shadow: 0 5px 12px rgba(78, 54, 0, 0.38) !important;
+}
+
+.template-campusRateRanking .rank-name,
+.template-campusRateRanking .rank-meta,
+.template-campusRateRanking .rank-value {
+  color: #ffffff !important;
+  text-shadow: 0 6px 12px rgba(37, 24, 16, 0.36) !important;
+}
+
+/* Final campus template background: user supplied blurred gate image. */
+.campus-bg.bg-campusGateBlur {
+  inset: 0;
+  background-color: #d9e8f3;
+}
+
+.campus-bg.bg-campusGateBlur .campus-sky,
+.campus-bg.bg-campusGateBlur .campus-building,
+.campus-bg.bg-campusGateBlur .impact-beam,
+.campus-bg.bg-campusGateBlur .impact-flare,
+.campus-bg.bg-campusGateBlur .impact-particles,
+.campus-bg.bg-campusGateBlur .campus-ribbon {
+  display: none;
+}
+
+.template-campusRateRanking .scene-vignette {
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.08), transparent 28%, transparent 76%, rgba(0, 0, 0, 0.16)),
+    radial-gradient(circle at 50% 50%, transparent 0 54%, rgba(0, 0, 0, 0.12) 100%);
+}
+
+/* Final override for template 3. Keep this at the end so older shared locks cannot reapply outlines. */
+.campus-bg.bg-campusGateBlur {
+  background:
+    linear-gradient(180deg, #eaf6ff 0%, #dfeaf3 18%, #a8a4aa 25%, #c79b58 37%, #7b2b24 61%, #241715 78%, #6f8d3a 100%) !important;
+}
+
+.campus-bg.bg-campusGateBlur::before,
+.campus-bg.bg-campusGateBlur::after {
+  content: '';
+  position: absolute;
+  left: -80px;
+  right: -80px;
+  pointer-events: none;
+}
+
+.campus-bg.bg-campusGateBlur::before {
+  top: 330px;
+  height: 940px;
+  background:
+    radial-gradient(ellipse at 50% 18%, rgba(42, 86, 158, 0.82) 0 22%, transparent 24%),
+    linear-gradient(180deg, transparent 0 12%, rgba(190, 137, 69, 0.86) 13% 22%, rgba(58, 91, 166, 0.78) 23% 34%, rgba(180, 138, 75, 0.78) 35% 43%, rgba(103, 37, 31, 0.9) 44% 66%, rgba(34, 24, 22, 0.9) 67% 100%),
+    linear-gradient(90deg, transparent 0 9%, rgba(81, 35, 30, 0.9) 11% 18%, transparent 20% 80%, rgba(81, 35, 30, 0.9) 82% 89%, transparent 91% 100%);
+  filter: blur(18px);
+  opacity: 0.92;
+}
+
+.campus-bg.bg-campusGateBlur::after {
+  bottom: -90px;
+  height: 420px;
+  background:
+    radial-gradient(circle at 18% 35%, rgba(185, 211, 142, 0.84), transparent 25%),
+    radial-gradient(circle at 72% 30%, rgba(150, 184, 92, 0.8), transparent 31%),
+    radial-gradient(circle at 48% 62%, rgba(214, 229, 182, 0.72), transparent 24%),
+    linear-gradient(180deg, transparent 0%, rgba(82, 113, 42, 0.72) 72%, rgba(39, 58, 24, 0.9) 100%);
+  filter: blur(18px);
+  opacity: 0.9;
+}
+
+.campus-bg.bg-campusGateBlur .campus-sky {
+  inset: 0;
+  background:
+    radial-gradient(circle at 14% 22%, rgba(255, 255, 255, 0.72), transparent 16%),
+    radial-gradient(circle at 74% 10%, rgba(255, 255, 255, 0.58), transparent 21%),
+    linear-gradient(180deg, rgba(255, 255, 255, 0.34) 0 21%, transparent 37%);
+  filter: blur(11px);
+  opacity: 0.88;
+}
+
+.campus-bg.bg-campusGateBlur .campus-building,
+.campus-bg.bg-campusGateBlur .impact-beam,
+.campus-bg.bg-campusGateBlur .impact-flare,
+.campus-bg.bg-campusGateBlur .campus-ribbon {
+  display: none !important;
+}
+
+.template-campusRateRanking .scene-rankList .scene-content {
+  padding: 258px 52px 84px !important;
+}
+
+.template-campusRateRanking .scene-vignette {
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.1), transparent 22%, transparent 76%, rgba(0, 0, 0, 0.18)),
+    radial-gradient(circle at 50% 52%, transparent 0 62%, rgba(0, 0, 0, 0.2) 100%) !important;
+}
+
+.template-campusRateRanking .rank-title-block {
+  position: relative;
+  margin-bottom: 62px !important;
+}
+
+.template-campusRateRanking .rank-title-block::before,
+.template-campusRateRanking .rank-title-block::after {
+  content: '';
+  position: absolute;
+  left: 36px;
+  right: 36px;
+  height: 8px;
+  bottom: -22px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #ff3b27, #ff9363 45%, #ff3b27);
+  transform: skewX(-18deg);
+  opacity: 0.95;
+}
+
+.template-campusRateRanking .rank-title-block::before {
+  bottom: -10px;
+  left: 60px;
+  right: 72px;
+  height: 5px;
+  opacity: 0.62;
+}
+
+.template-campusRateRanking .rank-layout .video-title {
+  width: 100% !important;
+  padding: 0 !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  color: #fffdf4 !important;
+  -webkit-text-fill-color: #fffdf4 !important;
+  font-size: 88px !important;
+  line-height: 1.02 !important;
+  font-style: italic;
+  letter-spacing: 0 !important;
+  white-space: nowrap !important;
+  -webkit-text-stroke: 0 transparent !important;
+  text-shadow:
+    0 5px 0 #ff6248,
+    0 10px 0 rgba(241, 91, 63, 0.54),
+    0 0 18px rgba(255, 255, 255, 0.8) !important;
+  box-shadow: none !important;
+  filter: none !important;
+}
+
+.template-campusRateRanking .rank-header-row-three {
+  grid-template-columns: minmax(0, 1fr) 220px 238px !important;
+  margin: 0 38px 18px !important;
+}
+
+.template-campusRateRanking .rank-header-row-three span,
+.template-campusRateRanking .rank-header-row-three strong {
+  justify-self: center !important;
+  color: #ffe500 !important;
+  -webkit-text-fill-color: #ffe500 !important;
+  font-size: 48px !important;
+  font-weight: 900 !important;
+  line-height: 1 !important;
+  -webkit-text-stroke: 0 transparent !important;
+  text-shadow: 0 5px 10px rgba(0, 0, 0, 0.42) !important;
+  filter: none !important;
+}
+
+.template-campusRateRanking .rank-list {
+  gap: 9px !important;
+}
+
+.template-campusRateRanking .rank-row {
+  min-height: 62px !important;
+  grid-template-columns: minmax(0, 1fr) 220px 238px !important;
+  gap: 10px !important;
+  padding: 0 !important;
+  border: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+}
+
+.template-campusRateRanking .rank-name,
+.template-campusRateRanking .rank-meta,
+.template-campusRateRanking .rank-value {
+  color: #ffffff !important;
+  -webkit-text-fill-color: #ffffff !important;
+  font-size: 43px !important;
+  font-weight: 900 !important;
+  line-height: 1.02 !important;
+  white-space: nowrap !important;
+  -webkit-text-stroke: 0 transparent !important;
+  text-shadow: 0 4px 10px rgba(0, 0, 0, 0.48) !important;
+  filter: none !important;
+}
+
+.template-campusRateRanking .rank-name {
+  justify-self: center !important;
+  max-width: 100%;
+  text-align: center;
+  overflow-wrap: normal;
+}
+
+.template-campusRateRanking .rank-meta,
+.template-campusRateRanking .rank-value {
+  justify-self: center !important;
+  font-size: 45px !important;
+}
+
+.template-campusRateRanking .video-footer {
+  display: none !important;
+}
+
+/* Reference template 3: campus gate ranking, rebuilt from the supplied screenshots. */
+.campus-bg.bg-campusGateBlur {
+  background:
+    linear-gradient(180deg, #eaf6ff 0%, #dfeaf3 18%, #a8a4aa 25%, #c79b58 37%, #7b2b24 61%, #241715 78%, #6f8d3a 100%);
+}
+
+.campus-bg.bg-campusGateBlur::before,
+.campus-bg.bg-campusGateBlur::after {
+  content: '';
+  position: absolute;
+  left: -80px;
+  right: -80px;
+  pointer-events: none;
+}
+
+.campus-bg.bg-campusGateBlur::before {
+  top: 330px;
+  height: 940px;
+  background:
+    radial-gradient(ellipse at 50% 18%, rgba(42, 86, 158, 0.82) 0 22%, transparent 24%),
+    linear-gradient(180deg, transparent 0 12%, rgba(190, 137, 69, 0.86) 13% 22%, rgba(58, 91, 166, 0.78) 23% 34%, rgba(180, 138, 75, 0.78) 35% 43%, rgba(103, 37, 31, 0.9) 44% 66%, rgba(34, 24, 22, 0.9) 67% 100%),
+    linear-gradient(90deg, transparent 0 9%, rgba(81, 35, 30, 0.9) 11% 18%, transparent 20% 80%, rgba(81, 35, 30, 0.9) 82% 89%, transparent 91% 100%);
+  filter: blur(18px);
+  opacity: 0.92;
+}
+
+.campus-bg.bg-campusGateBlur::after {
+  bottom: -90px;
+  height: 420px;
+  background:
+    radial-gradient(circle at 18% 35%, rgba(185, 211, 142, 0.84), transparent 25%),
+    radial-gradient(circle at 72% 30%, rgba(150, 184, 92, 0.8), transparent 31%),
+    radial-gradient(circle at 48% 62%, rgba(214, 229, 182, 0.72), transparent 24%),
+    linear-gradient(180deg, transparent 0%, rgba(82, 113, 42, 0.72) 72%, rgba(39, 58, 24, 0.9) 100%);
+  filter: blur(18px);
+  opacity: 0.9;
+}
+
+.campus-bg.bg-campusGateBlur .campus-sky {
+  inset: 0;
+  background:
+    radial-gradient(circle at 14% 22%, rgba(255, 255, 255, 0.72), transparent 16%),
+    radial-gradient(circle at 74% 10%, rgba(255, 255, 255, 0.58), transparent 21%),
+    linear-gradient(180deg, rgba(255, 255, 255, 0.34) 0 21%, transparent 37%);
+  filter: blur(11px);
+  opacity: 0.88;
+}
+
+.campus-bg.bg-campusGateBlur .campus-building {
+  display: none;
+}
+
+.campus-bg.bg-campusGateBlur .impact-beam,
+.campus-bg.bg-campusGateBlur .impact-flare,
+.campus-bg.bg-campusGateBlur .campus-ribbon {
+  display: none;
+}
+
+.campus-bg.bg-campusGateBlur .particle,
+.campus-bg.bg-campusGateBlur .particle-glow {
+  background: rgba(255, 255, 255, 0.28);
+  box-shadow: 0 0 18px rgba(255, 255, 255, 0.28);
+  filter: blur(3px);
+}
+
+.template-campusRateRanking .scene-rankList .scene-content {
+  padding: 258px 52px 84px;
+}
+
+.template-campusRateRanking .scene-vignette {
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.1), transparent 22%, transparent 76%, rgba(0, 0, 0, 0.18)),
+    radial-gradient(circle at 50% 52%, transparent 0 62%, rgba(0, 0, 0, 0.2) 100%);
+}
+
+.template-campusRateRanking .rank-title-block {
+  position: relative;
+  margin-bottom: 62px;
+}
+
+.template-campusRateRanking .rank-title-block::before,
+.template-campusRateRanking .rank-title-block::after {
+  content: '';
+  position: absolute;
+  left: 36px;
+  right: 36px;
+  height: 8px;
+  bottom: -22px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #ff3b27, #ff9363 45%, #ff3b27);
+  transform: skewX(-18deg);
+  opacity: 0.95;
+}
+
+.template-campusRateRanking .rank-title-block::before {
+  bottom: -10px;
+  left: 60px;
+  right: 72px;
+  height: 5px;
+  opacity: 0.62;
+}
+
+.template-campusRateRanking .rank-layout .video-title {
+  width: 100%;
+  padding: 0;
+  border-radius: 0;
+  background: transparent;
+  color: #fffdf4;
+  -webkit-text-fill-color: #fffdf4;
+  font-size: 88px;
+  line-height: 1.02;
+  font-style: italic;
+  letter-spacing: 0;
+  white-space: nowrap;
+  -webkit-text-stroke: 0 transparent !important;
+  text-shadow:
+    0 5px 0 #ff6248,
+    0 10px 0 rgba(241, 91, 63, 0.54),
+    0 0 18px rgba(255, 255, 255, 0.8) !important;
+  box-shadow: none;
+  filter: none !important;
+}
+
+.template-campusRateRanking .rank-header-row-three {
+  grid-template-columns: minmax(0, 1fr) 220px 238px;
+  margin: 0 38px 18px;
+}
+
+.template-campusRateRanking .rank-header-row-three span,
+.template-campusRateRanking .rank-header-row-three strong {
+  justify-self: center;
+  color: #ffe500;
+  -webkit-text-fill-color: #ffe500;
+  font-size: 48px;
+  font-weight: 900;
+  line-height: 1;
+  -webkit-text-stroke: 0 transparent !important;
+  text-shadow:
+    0 5px 10px rgba(0, 0, 0, 0.42),
+    0 0 18px rgba(255, 229, 0, 0.42) !important;
+  filter: none !important;
+}
+
+.template-campusRateRanking .rank-list {
+  gap: 9px;
+}
+
+.template-campusRateRanking .rank-row {
+  min-height: 62px;
+  grid-template-columns: minmax(0, 1fr) 220px 238px;
+  gap: 10px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+.template-campusRateRanking .rank-name,
+.template-campusRateRanking .rank-meta,
+.template-campusRateRanking .rank-value {
+  color: #ffffff !important;
+  -webkit-text-fill-color: #ffffff !important;
+  font-size: 43px;
+  font-weight: 900;
+  line-height: 1.02;
+  white-space: nowrap;
+  -webkit-text-stroke: 0 transparent !important;
+  text-shadow: 0 4px 10px rgba(0, 0, 0, 0.48) !important;
+  filter: none !important;
+}
+
+.template-campusRateRanking .rank-name {
+  justify-self: center;
+  max-width: 100%;
+  text-align: center;
+  overflow-wrap: normal;
+}
+
+.template-campusRateRanking .rank-meta,
+.template-campusRateRanking .rank-value {
+  justify-self: center;
+  font-size: 45px;
+}
+
+.template-campusRateRanking .rank-value,
+.template-campusRateRanking .rank-meta {
+  color: #ffffff !important;
+  -webkit-text-fill-color: #ffffff !important;
+  text-shadow: 0 4px 10px rgba(0, 0, 0, 0.48) !important;
+}
+
+.template-campusRateRanking .video-footer {
+  display: none;
+}
+
+/* Absolute final pass: no black outlines or black shadows on any rendered video text. */
+.video-root .video-title,
+.video-root .video-subtitle,
+.video-root .rank-header-row span,
+.video-root .rank-header-row strong,
+.video-root .rank-name,
+.video-root .rank-meta,
+.video-root .rank-value,
+.video-root .metric-label,
+.video-root .metric-number,
+.video-root .metric-unit,
+.video-root .info-chip span,
+.video-root .info-chip strong,
+.video-root .cta-highlight span,
+.video-root .cta-highlight strong,
+.video-root .cta-item span,
+.video-root .cta-item strong,
+.video-root .comment-cta-lead span,
+.video-root .comment-cta-lead strong,
+.video-root .comment-cta-line span,
+.video-root .comment-cta-line strong,
+.video-root .video-footer {
+  -webkit-text-stroke: 0 transparent !important;
+  filter: none !important;
+}
+
+.video-root .video-title {
+  text-shadow:
+    0 5px 0 rgba(214, 152, 28, 0.78),
+    0 10px 20px rgba(255, 236, 165, 0.38) !important;
+}
+
+.video-root .rank-header-row span,
+.video-root .rank-name,
+.video-root .comment-cta-line strong,
+.video-root .metric-number,
+.video-root .metric-unit,
+.video-root .info-chip strong,
+.video-root .cta-item strong,
+.video-root .video-footer {
+  text-shadow:
+    0 3px 0 rgba(180, 82, 0, 0.42),
+    0 0 16px rgba(255, 229, 0, 0.62) !important;
+}
+
+.video-root .rank-header-row strong,
+.video-root .rank-value,
+.video-root .comment-cta-lead strong,
+.video-root .cta-highlight strong {
+  text-shadow:
+    0 0 10px rgba(255, 80, 126, 0.92),
+    0 0 24px rgba(255, 80, 126, 0.58) !important;
+}
+
+.video-root .video-subtitle,
+.video-root .metric-label,
+.video-root .info-chip span,
+.video-root .cta-highlight span,
+.video-root .cta-item span,
+.video-root .comment-cta-lead span,
+.video-root .comment-cta-line span {
+  text-shadow:
+    0 3px 0 rgba(165, 44, 24, 0.48),
+    0 0 14px rgba(255, 255, 255, 0.28) !important;
+}
+
+.template-redRateRanking .comment-cta-lead strong {
+  color: #ff2f5d !important;
+  -webkit-text-fill-color: #ff2f5d !important;
+  text-shadow:
+    2px 0 0 rgba(255, 255, 255, 0.88),
+    -2px 0 0 rgba(255, 255, 255, 0.88),
+    0 2px 0 rgba(255, 255, 255, 0.88),
+    0 -2px 0 rgba(255, 255, 255, 0.88),
+    0 0 18px rgba(255, 47, 93, 0.82),
+    0 0 32px rgba(255, 47, 93, 0.46) !important;
+}
+
+.template-redRateRanking .scene-rankList .rank-layout {
+  transform: translate(-34px, 68px);
+}
+
+/* Solid text pass for the rebuilt red ranking template. */
+.template-redRateRanking .rank-layout .video-title {
+  color: #fff8d8;
+  -webkit-text-fill-color: #fff8d8;
+  -webkit-text-stroke: 3px #63400b;
+  text-shadow: 0 0 12px rgba(255, 255, 255, 0.28);
+  filter:
+    drop-shadow(0 7px 0 #d4a52c)
+    drop-shadow(0 10px 0 #593600);
+}
+
+.template-redRateRanking .rank-header-row span,
+.template-redRateRanking .rank-name {
+  color: #ffe500;
+  -webkit-text-fill-color: #ffe500;
+  -webkit-text-stroke: 5px #000000;
+  text-shadow: 0 0 10px rgba(255, 229, 0, 0.22);
+  filter: drop-shadow(3px 3px 0 #000000);
+}
+
+.template-redRateRanking .rank-header-row strong,
+.template-redRateRanking .rank-value {
+  color: #ffffff;
+  -webkit-text-fill-color: #ffffff;
+  -webkit-text-stroke: 2px #ff547a;
+  text-shadow:
+    0 0 10px rgba(255, 47, 93, 0.98),
+    0 0 24px rgba(255, 47, 93, 0.76);
+  filter: none;
+}
+
+.template-redRateRanking .comment-cta-lead span,
+.template-redRateRanking .comment-cta-line span {
+  color: #ffffff;
+  -webkit-text-fill-color: #ffffff;
+  -webkit-text-stroke: 5px #000000;
+  text-shadow: 0 0 12px rgba(255, 255, 255, 0.18);
+  filter: drop-shadow(4px 4px 0 #000000);
+}
+
+.template-redRateRanking .comment-cta-lead strong {
+  color: #ff2f5d;
+  -webkit-text-fill-color: #ff2f5d;
+  -webkit-text-stroke: 4px #ffffff;
+  text-shadow: 0 0 22px rgba(255, 47, 93, 0.78);
+  filter: drop-shadow(4px 4px 0 rgba(0, 0, 0, 0.9));
+}
+
+.template-redRateRanking .comment-cta-line strong {
+  color: #ffe500;
+  -webkit-text-fill-color: #ffe500;
+  -webkit-text-stroke: 5px #000000;
+  text-shadow: 0 0 14px rgba(255, 229, 0, 0.3);
+  filter: drop-shadow(4px 4px 0 #000000);
+}
+
+/* Shadow-outline pass: solid glyph interiors, closer to the reference screenshots. */
+.template-redRateRanking .rank-layout .video-title {
+  -webkit-text-fill-color: #fff8dc;
+  -webkit-text-stroke: 0 transparent;
+  text-shadow:
+    3px 0 0 #6a4200,
+    -3px 0 0 #6a4200,
+    0 3px 0 #6a4200,
+    0 -3px 0 #6a4200,
+    3px 3px 0 #6a4200,
+    -3px -3px 0 #6a4200,
+    -3px 3px 0 #6a4200,
+    3px -3px 0 #6a4200,
+    0 8px 0 #e2b63a,
+    0 12px 0 #5c3600,
+    0 0 16px rgba(255, 255, 255, 0.38);
+  filter: none;
+}
+
+.template-redRateRanking .rank-header-row span,
+.template-redRateRanking .rank-name,
+.template-redRateRanking .comment-cta-line strong {
+  -webkit-text-fill-color: #ffe500;
+  -webkit-text-stroke: 0 transparent;
+  text-shadow:
+    4px 0 0 #000000,
+    -4px 0 0 #000000,
+    0 4px 0 #000000,
+    0 -4px 0 #000000,
+    4px 4px 0 #000000,
+    -4px -4px 0 #000000,
+    -4px 4px 0 #000000,
+    4px -4px 0 #000000,
+    0 0 12px rgba(255, 229, 0, 0.32);
+  filter: none;
+}
+
+.template-redRateRanking .rank-header-row strong,
+.template-redRateRanking .rank-value {
+  -webkit-text-fill-color: #ffffff;
+  -webkit-text-stroke: 0 transparent;
+  text-shadow:
+    2px 0 0 #ff4f75,
+    -2px 0 0 #ff4f75,
+    0 2px 0 #ff4f75,
+    0 -2px 0 #ff4f75,
+    0 0 12px rgba(255, 47, 93, 0.96),
+    0 0 28px rgba(255, 47, 93, 0.72);
+}
+
+.template-redRateRanking .comment-cta-lead span,
+.template-redRateRanking .comment-cta-line span {
+  -webkit-text-fill-color: #ffffff;
+  -webkit-text-stroke: 0 transparent;
+  text-shadow:
+    5px 0 0 #000000,
+    -5px 0 0 #000000,
+    0 5px 0 #000000,
+    0 -5px 0 #000000,
+    5px 5px 0 #000000,
+    -5px -5px 0 #000000,
+    -5px 5px 0 #000000,
+    5px -5px 0 #000000,
+    0 0 12px rgba(255, 255, 255, 0.2);
+  filter: none;
+}
+
+.template-redRateRanking .comment-cta-lead strong {
+  -webkit-text-fill-color: #ff2f5d;
+  -webkit-text-stroke: 0 transparent;
+  text-shadow:
+    4px 0 0 #ffffff,
+    -4px 0 0 #ffffff,
+    0 4px 0 #ffffff,
+    0 -4px 0 #ffffff,
+    4px 4px 0 #ffffff,
+    -4px -4px 0 #ffffff,
+    -4px 4px 0 #ffffff,
+    4px -4px 0 #ffffff,
+    7px 7px 0 rgba(0, 0, 0, 0.86),
+    0 0 20px rgba(255, 47, 93, 0.8);
+  filter: none;
+}
+
+/* Reference template 2: campus gate three-column rate ranking. */
+.campus-bg.bg-campusGateBlur {
+  background:
+    linear-gradient(180deg, #e8f6ff 0%, #cadff0 24%, #c19a63 38%, #7a241e 63%, #1d130d 100%);
+}
+
+.campus-bg.bg-campusGateBlur .campus-sky {
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.52), transparent 32%),
+    radial-gradient(ellipse at 50% 26%, rgba(31, 81, 137, 0.35), transparent 26%),
+    linear-gradient(180deg, transparent 0 34%, rgba(37, 73, 142, 0.46) 35% 47%, transparent 48% 100%);
+  filter: blur(8px);
+  opacity: 0.92;
+}
+
+.campus-bg.bg-campusGateBlur .campus-building {
+  display: block;
+  left: -90px;
+  right: -90px;
+  top: 332px;
+  bottom: auto;
+  height: 920px;
+  border-radius: 0;
+  padding: 0;
+  opacity: 0.92;
+  filter: blur(13px);
+  background:
+    linear-gradient(180deg, transparent 0 12%, #a67839 12% 21%, #355caa 22% 33%, #92673a 34% 42%, #6b221c 43% 62%, #271a13 63% 100%),
+    linear-gradient(90deg, transparent 0 10%, rgba(115, 33, 26, 0.9) 12% 18%, transparent 19% 81%, rgba(115, 33, 26, 0.9) 82% 88%, transparent 90% 100%);
+}
+
+.campus-bg.bg-campusGateBlur .campus-building span {
+  display: none;
+}
+
+.campus-bg.bg-campusGateBlur .impact-beam,
+.campus-bg.bg-campusGateBlur .impact-flare,
+.campus-bg.bg-campusGateBlur .campus-ribbon {
+  display: none;
+}
+
+.campus-bg.bg-campusGateBlur .particle {
+  background: rgba(255, 255, 255, 0.26);
+  box-shadow: 0 0 12px rgba(255, 255, 255, 0.28);
+}
+
+.template-campusRateRanking .scene-content {
+  padding: 136px 76px 132px;
+}
+
+.template-campusRateRanking .rank-title-block {
+  margin-bottom: 70px;
+}
+
+.template-campusRateRanking .rank-title-block::after {
+  content: '';
+  display: block;
+  width: 92%;
+  height: 16px;
+  margin: 10px auto 0;
+  border-radius: 999px;
+  background: linear-gradient(90deg, transparent, #ff4c2f, #ffffff, #ff4c2f, transparent);
+  transform: skewX(-18deg);
+}
+
+.template-campusRateRanking .rank-layout .video-title {
+  width: 100%;
+  padding: 0;
+  border-radius: 0;
+  background: transparent;
+  color: #ffffff;
+  font-size: 56px;
+  line-height: 1.04;
+  font-style: italic;
+  -webkit-text-stroke: 5px #ff4b31;
+  text-shadow:
+    3px 5px 0 rgba(255, 255, 255, 0.78),
+    7px 9px 0 rgba(177, 40, 22, 0.7),
+    0 0 14px rgba(255, 255, 255, 0.72);
+  box-shadow: none;
+}
+
+.template-campusRateRanking .rank-header-row-three {
+  grid-template-columns: minmax(0, 1fr) 188px 188px;
+  margin: 0 0 18px;
+}
+
+.template-campusRateRanking .rank-header-row-three span,
+.template-campusRateRanking .rank-header-row-three strong {
+  justify-self: center;
+  color: #ffe500;
+  font-size: 34px;
+  line-height: 1;
+  -webkit-text-stroke: 2px #000000;
+  text-shadow:
+    3px 3px 0 #000000,
+    0 0 14px rgba(255, 229, 0, 0.42);
+}
+
+.template-campusRateRanking .rank-list {
+  gap: 8px;
+}
+
+.template-campusRateRanking .rank-row {
+  min-height: 58px;
+  grid-template-columns: minmax(0, 1fr) 188px 188px;
+  gap: 12px;
+}
+
+.rank-meta {
+  justify-self: center;
+  color: #ffffff;
+  font-size: 34px;
+  font-weight: 900;
+  line-height: 1;
+  white-space: nowrap;
+  -webkit-text-stroke: 2px #000000;
+  text-shadow:
+    3px 3px 0 #000000,
+    0 0 10px rgba(255, 255, 255, 0.28);
+}
+
+.template-campusRateRanking .rank-name {
+  color: #ffffff;
+  font-size: 34px;
+  line-height: 1.02;
+  text-align: center;
+  -webkit-text-stroke: 2px #000000;
+  text-shadow:
+    3px 3px 0 #000000,
+    0 0 10px rgba(255, 255, 255, 0.24);
+}
+
+.template-campusRateRanking .rank-value {
+  justify-self: center;
+  color: #ffffff;
+  font-size: 34px;
+  -webkit-text-stroke: 2px #000000;
+  text-shadow:
+    3px 3px 0 #000000,
+    0 0 10px rgba(255, 255, 255, 0.28);
+}
+
+.template-campusRateRanking .video-footer {
+  display: none;
+}
+
+/* Rebuilt red rate ranking template from the three supplied screenshots. */
+.campus-bg.bg-redRateRanking {
+  background:
+    radial-gradient(circle at 6% 93%, rgba(255, 246, 214, 0.78) 0 3.2%, transparent 10%),
+    radial-gradient(circle at 90% 6%, rgba(255, 246, 214, 0.82) 0 3%, transparent 11%),
+    radial-gradient(circle at 48% 100%, rgba(255, 112, 20, 0.72), transparent 18%),
+    linear-gradient(180deg, #ff5139 0%, #e50918 32%, #d90412 75%, #fb3f19 100%);
+}
+
+.campus-bg.bg-redRateRanking .campus-sky {
+  background:
+    radial-gradient(circle at 34% 5%, rgba(255, 255, 255, 0.26) 0 2px, transparent 38px),
+    radial-gradient(circle at 78% 18%, rgba(255, 255, 255, 0.3) 0 3px, transparent 42px),
+    radial-gradient(circle at 4% 72%, rgba(255, 255, 255, 0.48) 0 10px, transparent 58px),
+    radial-gradient(circle at 93% 23%, rgba(255, 255, 255, 0.56) 0 7px, transparent 56px),
+    radial-gradient(circle at 45% 11%, rgba(255, 255, 255, 0.2) 0 5px, transparent 34px),
+    linear-gradient(180deg, rgba(255, 255, 255, 0.18), transparent 46%);
+  filter: blur(9px);
+  opacity: 0.92;
+}
+
+.campus-bg.bg-redRateRanking .impact-flare {
+  top: 94%;
+  width: 780px;
+  height: 260px;
+  margin-left: -390px;
+  margin-top: -130px;
+  background: radial-gradient(ellipse, rgba(255, 220, 139, 0.68), rgba(255, 103, 30, 0.38) 34%, transparent 72%);
+  opacity: 0.72;
+  filter: blur(10px);
+}
+
+.campus-bg.bg-redRateRanking .impact-beam,
+.campus-bg.bg-redRateRanking .campus-ribbon,
+.campus-bg.bg-redRateRanking .campus-building {
+  display: none;
+}
+
+.campus-bg.bg-redRateRanking .particle,
+.campus-bg.bg-redRateRanking .particle-glow {
+  background: rgba(255, 245, 226, 0.5);
+  box-shadow: 0 0 24px rgba(255, 238, 210, 0.42);
+  filter: blur(2px);
+}
+
+.template-redRateRanking .scene-rankList .scene-content {
+  padding: 28px 42px 44px;
+}
+
+.template-redRateRanking .rank-title-block {
+  margin-bottom: 36px;
+}
+
+.template-redRateRanking .rank-layout .video-title {
+  width: 100%;
+  padding: 0;
+  border-radius: 0;
+  background: transparent;
+  color: #fff7d4;
+  font-size: 112px;
+  line-height: 1.02;
+  letter-spacing: 0;
+  white-space: pre-line;
+  -webkit-text-stroke: 3px #684000;
+  text-shadow:
+    0 7px 0 #f1c84c,
+    0 12px 0 #6d4300,
+    2px 2px 0 #6d4300,
+    0 0 18px rgba(255, 255, 255, 0.38);
+  box-shadow: none;
+}
+
+.template-redRateRanking .rank-header-row {
+  grid-template-columns: minmax(0, 1fr) 350px;
+  margin: 10px 58px 42px;
+}
+
+.template-redRateRanking .rank-header-row span,
+.template-redRateRanking .rank-header-row strong {
+  justify-self: center;
+  color: #ffe500;
+  font-size: 62px;
+  font-weight: 900;
+  line-height: 1;
+  -webkit-text-stroke: 4px #000000;
+  text-shadow:
+    4px 5px 0 #000000,
+    0 0 14px rgba(255, 229, 0, 0.4);
+}
+
+.template-redRateRanking .rank-header-row strong {
+  color: #ffffff;
+  -webkit-text-stroke: 2px #ff4f75;
+  text-shadow:
+    0 0 10px rgba(255, 47, 93, 0.92),
+    0 0 24px rgba(255, 47, 93, 0.72);
+}
+
+.template-redRateRanking .rank-list {
+  gap: 32px;
+}
+
+.template-redRateRanking .rank-row {
+  min-height: 86px;
+  grid-template-columns: minmax(0, 1fr) 350px;
+  gap: 18px;
+}
+
+.template-redRateRanking .rank-name {
+  justify-self: center;
+  color: #ffe500;
+  font-size: 66px;
+  line-height: 1.06;
+  font-weight: 900;
+  text-align: center;
+  -webkit-text-stroke: 4px #000000;
+  text-shadow:
+    4px 5px 0 #000000,
+    0 0 14px rgba(255, 229, 0, 0.28);
+}
+
+.template-redRateRanking .rank-value {
+  justify-self: center;
+  color: #ffffff;
+  font-size: 72px;
+  line-height: 1;
+  font-weight: 900;
+  white-space: nowrap;
+  -webkit-text-stroke: 2px #ff547a;
+  text-shadow:
+    0 0 10px rgba(255, 47, 93, 0.94),
+    0 0 24px rgba(255, 47, 93, 0.72);
+}
+
+.template-redRateRanking .scene-cta .scene-content {
+  padding: 0 34px;
+}
+
+.template-redRateRanking .comment-cta-layout {
+  justify-content: flex-start;
+  gap: 150px;
+  padding-top: 420px;
+  padding-bottom: 0;
+}
+
+.template-redRateRanking .comment-cta-lead {
+  justify-content: flex-start;
+  gap: 26px;
+}
+
+.template-redRateRanking .comment-cta-lead span {
+  color: #ffffff;
+  font-size: 74px;
+  line-height: 1.04;
+  -webkit-text-stroke: 5px #000000;
+  text-shadow:
+    5px 6px 0 #000000,
+    0 0 18px rgba(255, 255, 255, 0.22);
+}
+
+.template-redRateRanking .comment-cta-lead strong {
+  color: #ff2f5d;
+  font-size: 80px;
+  line-height: 1.04;
+  -webkit-text-stroke: 4px #ffffff;
+  text-shadow:
+    5px 6px 0 rgba(0, 0, 0, 0.88),
+    0 0 22px rgba(255, 47, 93, 0.74);
+}
+
+.template-redRateRanking .comment-cta-lines {
+  gap: 128px;
+}
+
+.template-redRateRanking .comment-cta-line {
+  gap: 12px;
+  white-space: nowrap;
+}
+
+.template-redRateRanking .comment-cta-line span {
+  color: #ffffff;
+  font-size: 72px;
+  line-height: 1.04;
+  -webkit-text-stroke: 5px #000000;
+  text-shadow:
+    5px 6px 0 #000000,
+    0 0 18px rgba(255, 255, 255, 0.2);
+}
+
+.template-redRateRanking .comment-cta-line strong {
+  color: #ffe500;
+  font-size: 76px;
+  line-height: 1.04;
+  -webkit-text-stroke: 4px #000000;
+  text-shadow:
+    5px 6px 0 #000000,
+    0 0 18px rgba(255, 229, 0, 0.38);
+}
+
+.template-redRateRanking .video-footer {
+  display: none;
+}
+
+/* Absolute last lock: template 3 uses the uploaded campus image directly. */
+.campus-bg.bg-campusGateBlur {
+  inset: 0 !important;
+  overflow: hidden !important;
+  background: none !important;
+}
+
+.campus-bg.bg-campusGateBlur .campus-bg-image {
+  position: absolute !important;
+  inset: 0 !important;
+  z-index: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: fill !important;
+  opacity: 1 !important;
+  filter: none !important;
+  transform: none !important;
+}
+
+.campus-bg.bg-campusGateBlur::before,
+.campus-bg.bg-campusGateBlur::after,
+.campus-bg.bg-campusGateBlur .campus-sky,
+.campus-bg.bg-campusGateBlur .campus-building,
+.campus-bg.bg-campusGateBlur .impact-beam,
+.campus-bg.bg-campusGateBlur .impact-flare,
+.campus-bg.bg-campusGateBlur .impact-particles,
+.campus-bg.bg-campusGateBlur .campus-ribbon {
+  display: none !important;
+  opacity: 0 !important;
+}
+
+.template-campusRateRanking .scene-vignette {
+  display: none !important;
+}
+.has-custom-color {
+  color: var(--field-color) !important;
+  -webkit-text-fill-color: var(--field-color) !important;
+}
+
+.has-custom-font-size {
+  font-size: var(--field-font-size) !important;
+}

@@ -1,0 +1,12 @@
+node_modules/
+dist/
+build/
+outputs/*.mp4
+outputs/*.mov
+outputs/*.webm
+outputs/*.json
+outputs/*.log
+.DS_Store
+.env
+.env.local
+*.tsbuildinfo
